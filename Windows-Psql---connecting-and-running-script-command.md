@@ -3,7 +3,7 @@
 ### Create Schema 
 `psql -f [output_before_script] -U [username] -h [destinationServerIp] -p [port] [destinationDBName]`
 
-### Create kettle migration job(for each table)
+### Create kettle migration job
 `PERL .\sqlserver2pgsql.pl -b output_before_script -a output_after_script -u output_unsure_script -k [FullPath]\data-integration  -sd [MSSQLDBNAME] -sh [MSSQLHOSTIP] -sp [PORT] -su [MSSQLUSER] -sw [MSSQLPASSWORD] -pd [PQSQLUSER] -ph [PQSQLHOSTIP] -pp [PORT] -pu [PQSQLUSER] -pw [PQSQLPASSWORD] -f [MSSQLDBSCRIPT]`
 
 ### Start migration
